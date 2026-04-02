@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar-Alpha Solutions | Ali Djibril</title>
+    <style>
+        :root {
+            --gold: #FFD700;
+            --dark-bg: #0A192F;
+            --accent-blue: #172A45;
+            --text-silver: #8892B0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--dark-bg);
+            color: white;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 25px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--gold);
+            background: rgba(10, 25, 47, 0.9);
+        }
+
+        .logo-main {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--gold);
+            letter-spacing: 3px;
+        }
+
+        .hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        h1 span {
+            display: block;
+            color: var(--gold);
+            font-size: 3.5rem;
+        }
+
+        .description {
+            max-width: 600px;
+            color: var(--text-silver);
+            margin-bottom: 40px;
+        }
+
+        /* BOUTON INTERACTIF */
+        .cta-btn {
+            display: inline-block;
+            padding: 18px 50px;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            background: transparent;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: var(--gold);
+            color: var(--dark-bg);
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            font-size: 0.7rem;
+            color: var(--text-silver);
+            background: #071221;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-main">SOLAR-ALPHA</div>
+        <div style="color: var(--gold); font-size: 0.8rem;">SOUVERAINETÉ</div>
+    </header>
+
+    <section class="hero">
+        <h1>L'ÉNERGIE EST UNE <span>ARME</span></h1>
+        <p class="description">
+            Ali Djibril & Solar-Alpha Solutions déploient des infrastructures résilientes pour l'indépendance des nations.
+        </p>
+
+        <div class="btn-container">
+            <button onclick="validerAcces()" class="cta-btn">
+                Accès Sécurisé
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 SOLAR-ALPHA SOLUTIONS | PRÉSIDENT : ALI DJIBRIL<br>
+        CONFIDENTIALITÉ NIVEAU ALPHA - SYSTÈME ARMÉ.
+    </footer>
+
+    <script>
+    function validerAcces() {
+        alert("SYSTÈME SOLAR-ALPHA : Connexion en cours...\n\nAccès autorisé : ALI DJIBRIL.\nStatut : Président Fondateur.\n\nBase opérationnelle. En attente de déploiement.");
+    }
+    </script>
+
+</body>
+</html>
